@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Biblioteca - Reservas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Gestão de Reservas</h1>
+        <nav>
+            <ul>
+                <li><a href="salas.html">Salas</a></li>
+                <li><a href="alunos.html">Alunos</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Nova Reserva</h2>
+            <form action="#" method="POST">
+                <label for="alunoID">Aluno (ID ou Nome):</label>
+                <input type="text" id="alunoID" name="alunoID"  required>
+
+                <label for="salaID">Sala (ID ou Nome):</label>
+                <input type="text" id="salaID" name="salaID"  required>
+
+                <label for="dataHora">Data e Hora:</label>
+                <input  id="dataHora" name="dataHora" required>
+
+                <button type="submit">Reservar Sala</button>
+            </form>
+        </div>
+
+        <div class="container">
+            <h2>Reservas Realizadas</h2>
+            <div class="card">
+                <h3>Reserva R1</h3>
+                <p>Data/Hora: 25/11/2025 às 10:00</p>
+                <p>Aluno: Lucas</p>
+                <p>Sala: 3º Ano A</p>
+            </div>
+            <div class="card">
+                <h3>Reserva R2</h3>
+                <p>Data/Hora: 26/11/2025 às 14:00</p>
+                <p>Aluno: Victória</p>
+                <p>Sala: 2º Ano B</p>
+            </div>
+             <div class="card">
+                <h3>Reserva R3</h3>
+                <p>Data/Hora: 26/11/2025 às 16:00</p>
+                <p>Aluno: Tereza</p>
+                <p>Sala: 2º Ano B</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sistema Biblioteca Escolar</p>
+    </footer>
+
+</body>
+</html>

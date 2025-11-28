@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Biblioteca - Salas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Gestão de Salas de Estudo</h1>
+        <nav>
+            <ul>
+                <li><a href="salas.html">Salas</a></li>
+                <li><a href="alunos.html">Alunos</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Cadastrar Nova Sala</h2>
+            <form action="#" method="POST">
+                <label for="nomeSala">Nome da Sala:</label>
+                <input type="text" id="nomeSala" name="nomeSala" required>
+
+                <label for="capacidade">Capacidade:</label>
+                <input type="number" id="capacidade" name="capacidade" min="1" required>
+
+                <button type="submit">Cadastrar Sala</button>
+            </form>
+        </div>
+
+        <div class="container">
+            <h2>Salas Cadastradas</h2>
+            <div class="card">
+                <h3>Sala 2-ANO-A (ID 1)</h3>
+                <p>Capacidade: 4 Pessoas</p>
+                <p>Total de Reservas: 15</p>
+            </div>
+            <div class="card">
+                <h3>Sala 2-ANO-B (ID 2)</h3>
+                <p>Capacidade: 6 Pessoas</p>
+                <p>Total de Reservas: 22</p>
+            </div>
+             <div class="card">
+                <h3>Sala 2-ANO-B (ID 3)</h3>
+                <p>Capacidade: 2 Pessoas</p>
+                <p>Total de Reservas: 8</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sistema Biblioteca Escolar</p>
+    </footer>
+
+</body>
+</html>

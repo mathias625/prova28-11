@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Biblioteca - Alunos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Gestão de Alunos</h1>
+        <nav>
+            <ul>
+                <li><a href="salas.html">Salas</a></li>
+                <li><a href="alunos.html">Alunos</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Cadastrar Novo Aluno</h2>
+            <form action="#" method="POST">
+                <label for="nomeAluno">Nome do Aluno:</label>
+                <input type="text" id="nomeAluno" name="nomeAluno" required>
+
+                <label for="turma">Turma:</label>
+                <input type="text" id="turma" name="turma" required>
+
+                <button type="submit">Cadastrar Aluno</button>
+            </form>
+        </div>
+
+        <div class="container">
+            <h2>Alunos Cadastrados</h2>
+            <div class="card">
+                <h3>Lucas(ID 1)</h3>
+                <p>Turma: 3º Ano A</p>
+                <p>Total de Reservas: 5</p>
+            </div>
+            <div class="card">
+                <h3>Victória(ID 2)</h3>
+                <p>Turma: 2º Ano B</p>
+                <p>Total de Reservas: 12</p>
+            </div>
+             <div class="card">
+                <h3>Tereza(ID 3)</h3>
+                <p>Turma: 2º Ano B</p>
+                <p>Total de Reservas: 1</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sistema Biblioteca Escolar</p>
+    </footer>
+
+</body>
+</html>
